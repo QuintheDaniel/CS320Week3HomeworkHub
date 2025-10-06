@@ -1,0 +1,35 @@
+- name: First play
+  hosts: cs320
+  tasks:
+    - name: First Task to do
+      ansible.builtin.ping:
+
+    - name: Second task output message
+      ansible.builtin.debug:
+        msg: This should output to my screen
+
+    - name: Number 1 Hostname
+      ansible.builtin.debug:
+        var: ansible_facts['hostname']
+       
+    - name: Number 2 IP addresses
+      ansible.builtin.debug:
+        var: ansible_facts['all_ipv4_addresses']
+
+    - name: Number 3 get Linux Distro Family
+      ansible.builtin.debug:
+        var: ansible_facts['distribution_file_variety']
+        
+    - name: Number 5 disk size 
+      ansible.builtin.debug:
+        var: ansible_facts['devices']['vda']['size']
+
+    - name: Number 5 RAM 
+      ansible.builtin.debug:
+        var: ansible_facts['memtotal_mb']
+
+    - name: Number 6 cores
+      ansible.builtin.debug:
+        var: ansible_facts['processor_cores']
+
+ 
