@@ -1,4 +1,4 @@
-- name: First play
+- name: Week 3 Homework
   hosts: cs320
   tasks:
     - name: First Task to do
